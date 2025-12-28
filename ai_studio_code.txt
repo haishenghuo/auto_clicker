@@ -1,0 +1,9 @@
+PyQt6
+opencv-python
+numpy
+mss
+Pillow
+pyautogui
+pynput
+pywin32
+rapidocr_onnxruntime  # 可选，用于OCR功能
